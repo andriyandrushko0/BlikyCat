@@ -1,0 +1,10 @@
+libraries/
+
+*.hex
+*.elf
+
+.vscode/
+*.code-workspace
+
+.DS_Store
+Thumbs.db
