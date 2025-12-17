@@ -1,6 +1,7 @@
-# LED Matrix Display Controller with IR Remote
+# Scrolli 😺 – The Chatty LED Matrix
 
-Arduino project for controlling a **96×16 LED matrix (MAX7219)** using an **IR remote**, with support for **Cyrillic and English text**, **scrolling messages**, **brightness & speed control**, **RGB status LED**, and **buzzer feedback**.
+A tiny, loud-mouthed Arduino project that **scrolls jokes, shouts messages, and reacts to an IR remote** on a **96×16 MAX7219 LED matrix**.  
+It supports **Cyrillic & English text**, adjustable **brightness and scroll speed**, plus **RGB LED moods** and cheerful **beep-boop buzzer feedback**.
 
 ---
 
